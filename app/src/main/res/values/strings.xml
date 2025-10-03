@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TSDMH7S21_RVIJ_P1P3</string>
+    <string name="cal">Calculadora de Operaciones básicas</string>
+    
+    <string name="calsuma">Sumar</string>
+    <string name="calresta">Restar</string>
+    <string name="calmul">Multiplicar</string>
+    <string name="caldiv">Dividir</string>
+    <string name="calraiz">Raíz</string>
+    <string name="calpot">Potencia</string>
+<string name="primer">Ingresa Primer número</string>
+    <string name="segundo">Ingresa Segundo número, n ó raíz</string>
+
+    <string name="ress">Resultado</string>
+
+</resources>
